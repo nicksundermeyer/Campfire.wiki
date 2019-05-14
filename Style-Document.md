@@ -1,1 +1,5 @@
-Welcome to the Campfire wiki!
+### Campfire Style
+
+## Character
+
+## Scenery
