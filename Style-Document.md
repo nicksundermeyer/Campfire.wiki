@@ -20,4 +20,4 @@ Journey
 ![](https://www.camposanto.com/press/downloads/firewatch/screenshots/firewatch_140830_01.png)
 
 ![](https://hdqwalls.com/download/mountains-trees-forest-3d-minimalism-ku-2932x2932.jpg)
-!(Minimalism and Game Design)[https://gamedevelopment.tutsplus.com/articles/minimalism-in-game-design-examples-tips-and-ideas--cms-23446]
+![Minimalism and Game Design](https://gamedevelopment.tutsplus.com/articles/minimalism-in-game-design-examples-tips-and-ideas--cms-23446)
