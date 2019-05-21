@@ -13,3 +13,11 @@ Journey
 
 
 ## Scenery
+![](https://66.media.tumblr.com/f8d7f07be8c2dce992b6a83179651032/tumblr_mihbgjUh4I1s6sd6lo7_500.png)
+
+![](https://www.camposanto.com/press/downloads/firewatch/screenshots/firewatch_151012_01.png)
+
+![](https://www.camposanto.com/press/downloads/firewatch/screenshots/firewatch_140830_01.png)
+
+![](https://hdqwalls.com/download/mountains-trees-forest-3d-minimalism-ku-2932x2932.jpg)
+!(Minimalism and Game Design)[https://gamedevelopment.tutsplus.com/articles/minimalism-in-game-design-examples-tips-and-ideas--cms-23446]
